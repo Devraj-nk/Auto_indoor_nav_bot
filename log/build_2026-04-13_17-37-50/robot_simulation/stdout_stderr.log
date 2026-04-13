@@ -1,0 +1,44 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (4.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/devraj/ain_ws/build/robot_simulation
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/launch/autonomous_navigation.launch.py
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/launch/house_sim.launch.py
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/launch/house_slam.launch.py
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/config/ekf.yaml
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/config/nav2_config.rviz
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/worlds/house.world
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/maps/house_map.pgm
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/maps/house_map.yaml
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/params/nav2_params.yaml
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/ament_index/resource_index/package_run_dependencies/robot_simulation
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/ament_index/resource_index/parent_prefix_path/robot_simulation
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.sh
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.dsv
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/path.sh
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/path.dsv
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.bash
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.sh
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.zsh
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.dsv
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/package.dsv
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/ament_index/resource_index/packages/robot_simulation
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig.cmake
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig-version.cmake
+-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/package.xml

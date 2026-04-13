@@ -1,0 +1,37 @@
+[1.951s] Invoking command in '/home/devraj/ain_ws/build/robot_patrol': PYTHONPATH=/home/devraj/ain_ws/build/robot_patrol/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/devraj/ain_ws/build/robot_patrol/build
+[2.400s] running develop
+[2.720s] Removing /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot-patrol.egg-link (link to .)
+[2.835s] Invoked command in '/home/devraj/ain_ws/build/robot_patrol' returned '0': PYTHONPATH=/home/devraj/ain_ws/build/robot_patrol/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/devraj/ain_ws/build/robot_patrol/build
+[2.836s] Invoking command in '/home/devraj/ain_ws/src/src/robot_patrol': PYTHONPATH=/home/devraj/ain_ws/build/robot_patrol/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robot_patrol build --build-base /home/devraj/ain_ws/build/robot_patrol/build install --record /home/devraj/ain_ws/build/robot_patrol/install.log --single-version-externally-managed install_data --force
+[3.448s] running egg_info
+[3.459s] writing ../../../build/robot_patrol/robot_patrol.egg-info/PKG-INFO
+[3.459s] writing dependency_links to ../../../build/robot_patrol/robot_patrol.egg-info/dependency_links.txt
+[3.459s] writing entry points to ../../../build/robot_patrol/robot_patrol.egg-info/entry_points.txt
+[3.459s] writing requirements to ../../../build/robot_patrol/robot_patrol.egg-info/requires.txt
+[3.459s] writing top-level names to ../../../build/robot_patrol/robot_patrol.egg-info/top_level.txt
+[3.462s] reading manifest file '../../../build/robot_patrol/robot_patrol.egg-info/SOURCES.txt'
+[3.465s] adding license file 'LICENSE'
+[3.473s] writing manifest file '../../../build/robot_patrol/robot_patrol.egg-info/SOURCES.txt'
+[3.474s] running build
+[3.474s] running build_py
+[3.474s] creating /home/devraj/ain_ws/build/robot_patrol/build
+[3.474s] creating /home/devraj/ain_ws/build/robot_patrol/build/lib
+[3.474s] creating /home/devraj/ain_ws/build/robot_patrol/build/lib/robot_patrol
+[3.477s] copying robot_patrol/house_patrol.py -> /home/devraj/ain_ws/build/robot_patrol/build/lib/robot_patrol
+[3.477s] copying robot_patrol/__init__.py -> /home/devraj/ain_ws/build/robot_patrol/build/lib/robot_patrol
+[3.477s] running install
+[3.481s] running install_lib
+[3.481s] creating /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot_patrol
+[3.481s] copying /home/devraj/ain_ws/build/robot_patrol/build/lib/robot_patrol/house_patrol.py -> /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot_patrol
+[3.481s] copying /home/devraj/ain_ws/build/robot_patrol/build/lib/robot_patrol/__init__.py -> /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot_patrol
+[3.484s] byte-compiling /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot_patrol/house_patrol.py to house_patrol.cpython-310.pyc
+[3.484s] byte-compiling /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot_patrol/__init__.py to __init__.cpython-310.pyc
+[3.484s] running install_data
+[3.489s] copying resource/robot_patrol -> /home/devraj/ain_ws/install/robot_patrol/share/ament_index/resource_index/packages
+[3.491s] copying package.xml -> /home/devraj/ain_ws/install/robot_patrol/share/robot_patrol
+[3.491s] running install_egg_info
+[3.498s] Copying ../../../build/robot_patrol/robot_patrol.egg-info to /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot_patrol-0.0.0-py3.10.egg-info
+[3.503s] running install_scripts
+[3.551s] Installing robot_patrol script to /home/devraj/ain_ws/install/robot_patrol/lib/robot_patrol
+[3.551s] writing list of installed files to '/home/devraj/ain_ws/build/robot_patrol/install.log'
+[3.622s] Invoked command in '/home/devraj/ain_ws/src/src/robot_patrol' returned '0': PYTHONPATH=/home/devraj/ain_ws/build/robot_patrol/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robot_patrol build --build-base /home/devraj/ain_ws/build/robot_patrol/build install --record /home/devraj/ain_ws/build/robot_patrol/install.log --single-version-externally-managed install_data --force

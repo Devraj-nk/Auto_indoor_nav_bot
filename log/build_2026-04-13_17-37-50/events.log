@@ -1,0 +1,490 @@
+[0.000000] (-) TimerEvent: {}
+[0.009412] (robot_description) JobQueued: {'identifier': 'robot_description', 'dependencies': OrderedDict()}
+[0.009525] (robot_patrol) JobQueued: {'identifier': 'robot_patrol', 'dependencies': OrderedDict()}
+[0.009558] (robot_simulation) JobQueued: {'identifier': 'robot_simulation', 'dependencies': OrderedDict([('robot_description', '/home/devraj/ain_ws/install/robot_description')])}
+[0.009593] (robot_description) JobStarted: {'identifier': 'robot_description'}
+[0.068457] (robot_patrol) JobStarted: {'identifier': 'robot_patrol'}
+[0.103921] (-) TimerEvent: {}
+[0.136503] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'cmake'}
+[0.139991] (robot_description) Command: {'cmd': ['/usr/local/bin/cmake', '/home/devraj/ain_ws/src/src/robot_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/devraj/ain_ws/install/robot_description'], 'cwd': '/home/devraj/ain_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devraj'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devraj'), ('OLDPWD', '/home/devraj'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2302'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/devraj/ros2_ws/install:/home/devraj/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'devraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devraj'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/PES2UG23CS167:@/tmp/.ICE-unix/2302,unix/PES2UG23CS167:/tmp/.ICE-unix/2302'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ea5c7aef_8fc9_4e5c_8a2c_bcb83e3301b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.225'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devraj/ain_ws/build/robot_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/devraj/turtlebot3_ws/build/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble')]), 'shell': False}
+[0.205060] (-) TimerEvent: {}
+[0.307888] (-) TimerEvent: {}
+[0.416639] (-) TimerEvent: {}
+[0.521291] (-) TimerEvent: {}
+[0.624332] (-) TimerEvent: {}
+[0.726586] (-) TimerEvent: {}
+[0.827770] (-) TimerEvent: {}
+[0.931330] (-) TimerEvent: {}
+[1.032988] (-) TimerEvent: {}
+[1.048040] (robot_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.135771] (-) TimerEvent: {}
+[1.239773] (-) TimerEvent: {}
+[1.361331] (-) TimerEvent: {}
+[1.475067] (-) TimerEvent: {}
+[1.590922] (-) TimerEvent: {}
+[1.764757] (-) TimerEvent: {}
+[1.795938] (robot_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.873663] (-) TimerEvent: {}
+[1.957940] (robot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.975607] (-) TimerEvent: {}
+[2.078948] (-) TimerEvent: {}
+[2.185956] (-) TimerEvent: {}
+[2.291599] (-) TimerEvent: {}
+[2.395364] (-) TimerEvent: {}
+[2.521200] (-) TimerEvent: {}
+[2.575093] (robot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.628229] (-) TimerEvent: {}
+[2.644376] (robot_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.652404] (robot_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.652783] (robot_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.728724] (-) TimerEvent: {}
+[2.786601] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.829667] (-) TimerEvent: {}
+[2.931369] (-) TimerEvent: {}
+[3.032708] (-) TimerEvent: {}
+[3.136680] (-) TimerEvent: {}
+[3.240744] (-) TimerEvent: {}
+[3.341987] (-) TimerEvent: {}
+[3.445059] (-) TimerEvent: {}
+[3.555405] (-) TimerEvent: {}
+[3.588916] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.648382] (robot_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.649674] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.652383] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.656558] (-) TimerEvent: {}
+[3.709505] (robot_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.776632] (-) TimerEvent: {}
+[3.881384] (-) TimerEvent: {}
+[3.984719] (-) TimerEvent: {}
+[4.093634] (-) TimerEvent: {}
+[4.195933] (-) TimerEvent: {}
+[4.305667] (-) TimerEvent: {}
+[4.410654] (-) TimerEvent: {}
+[4.512201] (-) TimerEvent: {}
+[4.629563] (-) TimerEvent: {}
+[4.690740] (robot_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.733530] (-) TimerEvent: {}
+[4.876446] (-) TimerEvent: {}
+[5.067588] (-) TimerEvent: {}
+[5.099687] (robot_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[5.171760] (-) TimerEvent: {}
+[5.284386] (-) TimerEvent: {}
+[5.387800] (-) TimerEvent: {}
+[5.490960] (-) TimerEvent: {}
+[5.602877] (-) TimerEvent: {}
+[5.706351] (-) TimerEvent: {}
+[5.764911] (robot_description) StdoutLine: {'line': b'-- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)\n'}
+[5.807138] (-) TimerEvent: {}
+[5.879943] (robot_description) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[5.907914] (-) TimerEvent: {}
+[6.009759] (-) TimerEvent: {}
+[6.121544] (-) TimerEvent: {}
+[6.223848] (-) TimerEvent: {}
+[6.329106] (-) TimerEvent: {}
+[6.436915] (-) TimerEvent: {}
+[6.538942] (-) TimerEvent: {}
+[6.643962] (-) TimerEvent: {}
+[6.684653] (robot_description) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[6.746406] (-) TimerEvent: {}
+[6.971017] (-) TimerEvent: {}
+[6.972412] (robot_description) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[7.008262] (robot_description) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[7.080093] (-) TimerEvent: {}
+[7.083144] (robot_description) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[7.091992] (robot_patrol) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/devraj/ain_ws/build/robot_patrol/build', '--no-deps', 'symlink_data'], 'cwd': '/home/devraj/ain_ws/build/robot_patrol', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'devraj', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:', 'HOME': '/home/devraj', 'OLDPWD': '/home/devraj', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GAZEBO_MASTER_URI': 'http://localhost:11345', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2302', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/devraj/ros2_ws/install:/home/devraj/turtlebot3_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'devraj', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'devraj', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/usr/share/gazebo-11/models:', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'WINDOWPATH': '2', 'OGRE_RESOURCE_PATH': '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/PES2UG23CS167:@/tmp/.ICE-unix/2302,unix/PES2UG23CS167:/tmp/.ICE-unix/2302', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ea5c7aef_8fc9_4e5c_8a2c_bcb83e3301b1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu-xorg', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.225', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '42', 'AMENT_PREFIX_PATH': '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu-xorg', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GAZEBO_RESOURCE_PATH': '/usr/share/gazebo-11:', 'GAZEBO_MODEL_DATABASE_URI': 'http://models.gazebosim.org', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/devraj/ain_ws/build/robot_patrol', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'GAZEBO_PLUGIN_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/devraj/ain_ws/build/robot_patrol/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk'}, 'shell': False}
+[7.184770] (-) TimerEvent: {}
+[7.289873] (-) TimerEvent: {}
+[7.307229] (robot_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.395819] (-) TimerEvent: {}
+[7.422586] (robot_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.498232] (-) TimerEvent: {}
+[7.602564] (-) TimerEvent: {}
+[7.705894] (-) TimerEvent: {}
+[7.814038] (robot_description) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[7.814666] (-) TimerEvent: {}
+[7.850009] (robot_description) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.919207] (-) TimerEvent: {}
+[8.051309] (-) TimerEvent: {}
+[8.119410] (robot_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[8.153743] (-) TimerEvent: {}
+[8.256464] (-) TimerEvent: {}
+[8.357515] (-) TimerEvent: {}
+[8.458485] (-) TimerEvent: {}
+[8.561884] (-) TimerEvent: {}
+[8.571604] (robot_patrol) StdoutLine: {'line': b'running develop\n'}
+[8.595654] (robot_description) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[8.614083] (robot_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[8.693060] (robot_description) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[8.696977] (-) TimerEvent: {}
+[8.715560] (robot_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[8.755908] (robot_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[8.804056] (-) TimerEvent: {}
+[8.822653] (robot_description) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.905003] (-) TimerEvent: {}
+[8.908119] (robot_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[9.005867] (-) TimerEvent: {}
+[9.173801] (-) TimerEvent: {}
+[9.282497] (-) TimerEvent: {}
+[9.315347] (robot_patrol) StdoutLine: {'line': b'running egg_info\n'}
+[9.336407] (robot_patrol) StdoutLine: {'line': b'creating robot_patrol.egg-info\n'}
+[9.337741] (robot_patrol) StdoutLine: {'line': b'writing robot_patrol.egg-info/PKG-INFO\n'}
+[9.337898] (robot_patrol) StdoutLine: {'line': b'writing dependency_links to robot_patrol.egg-info/dependency_links.txt\n'}
+[9.338001] (robot_patrol) StdoutLine: {'line': b'writing entry points to robot_patrol.egg-info/entry_points.txt\n'}
+[9.339539] (robot_patrol) StdoutLine: {'line': b'writing requirements to robot_patrol.egg-info/requires.txt\n'}
+[9.339865] (robot_patrol) StdoutLine: {'line': b'writing top-level names to robot_patrol.egg-info/top_level.txt\n'}
+[9.340698] (robot_patrol) StdoutLine: {'line': b"writing manifest file 'robot_patrol.egg-info/SOURCES.txt'\n"}
+[9.349782] (robot_patrol) StdoutLine: {'line': b"reading manifest file 'robot_patrol.egg-info/SOURCES.txt'\n"}
+[9.361208] (robot_patrol) StdoutLine: {'line': b"writing manifest file 'robot_patrol.egg-info/SOURCES.txt'\n"}
+[9.361666] (robot_patrol) StdoutLine: {'line': b'running build_ext\n'}
+[9.361844] (robot_patrol) StdoutLine: {'line': b'Creating /home/devraj/ain_ws/install/robot_patrol/lib/python3.10/site-packages/robot-patrol.egg-link (link to .)\n'}
+[9.362094] (robot_patrol) StdoutLine: {'line': b'Installing robot_patrol script to /home/devraj/ain_ws/install/robot_patrol/lib/robot_patrol\n'}
+[9.362337] (robot_patrol) StdoutLine: {'line': b'\n'}
+[9.362487] (robot_patrol) StdoutLine: {'line': b'Installed /home/devraj/ain_ws/build/robot_patrol\n'}
+[9.362586] (robot_patrol) StdoutLine: {'line': b'running symlink_data\n'}
+[9.362679] (robot_patrol) StdoutLine: {'line': b'creating /home/devraj/ain_ws/install/robot_patrol/share/ament_index\n'}
+[9.362773] (robot_patrol) StdoutLine: {'line': b'creating /home/devraj/ain_ws/install/robot_patrol/share/ament_index/resource_index\n'}
+[9.362866] (robot_patrol) StdoutLine: {'line': b'creating /home/devraj/ain_ws/install/robot_patrol/share/ament_index/resource_index/packages\n'}
+[9.362960] (robot_patrol) StdoutLine: {'line': b'symbolically linking /home/devraj/ain_ws/build/robot_patrol/resource/robot_patrol -> /home/devraj/ain_ws/install/robot_patrol/share/ament_index/resource_index/packages\n'}
+[9.363053] (robot_patrol) StdoutLine: {'line': b'symbolically linking /home/devraj/ain_ws/build/robot_patrol/package.xml -> /home/devraj/ain_ws/install/robot_patrol/share/robot_patrol\n'}
+[9.383669] (-) TimerEvent: {}
+[9.402791] (robot_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[9.406914] (robot_description) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[9.485759] (-) TimerEvent: {}
+[9.489650] (robot_patrol) CommandEnded: {'returncode': 0}
+[9.569698] (robot_patrol) JobEnded: {'identifier': 'robot_patrol', 'rc': 0}
+[9.590504] (-) TimerEvent: {}
+[9.705325] (-) TimerEvent: {}
+[9.811575] (-) TimerEvent: {}
+[9.921708] (-) TimerEvent: {}
+[9.988860] (robot_description) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[9.998524] (robot_description) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[10.022067] (-) TimerEvent: {}
+[10.099742] (robot_description) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[10.124771] (-) TimerEvent: {}
+[10.230554] (-) TimerEvent: {}
+[10.331665] (-) TimerEvent: {}
+[10.435790] (-) TimerEvent: {}
+[10.544743] (-) TimerEvent: {}
+[10.648603] (-) TimerEvent: {}
+[10.749863] (-) TimerEvent: {}
+[10.851063] (-) TimerEvent: {}
+[10.953019] (-) TimerEvent: {}
+[11.057640] (-) TimerEvent: {}
+[11.164044] (robot_description) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") \n'}
+[11.166919] (-) TimerEvent: {}
+[11.272570] (-) TimerEvent: {}
+[11.374410] (-) TimerEvent: {}
+[11.475758] (-) TimerEvent: {}
+[11.576919] (-) TimerEvent: {}
+[11.656967] (robot_description) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0") \n'}
+[11.699073] (-) TimerEvent: {}
+[11.805885] (-) TimerEvent: {}
+[11.907389] (-) TimerEvent: {}
+[11.958807] (robot_description) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[12.009689] (-) TimerEvent: {}
+[12.113321] (-) TimerEvent: {}
+[12.220500] (-) TimerEvent: {}
+[12.256809] (robot_description) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[12.327392] (-) TimerEvent: {}
+[12.437427] (-) TimerEvent: {}
+[12.450576] (robot_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[12.496030] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[12.540458] (-) TimerEvent: {}
+[12.633733] (robot_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[12.644465] (-) TimerEvent: {}
+[12.659459] (robot_description) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[12.668677] (robot_description) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[12.713167] (robot_description) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[12.750933] (-) TimerEvent: {}
+[12.851040] (robot_description) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[12.851327] (-) TimerEvent: {}
+[12.954823] (-) TimerEvent: {}
+[13.056706] (-) TimerEvent: {}
+[13.158705] (-) TimerEvent: {}
+[13.164724] (robot_description) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[13.210802] (robot_description) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[13.254997] (robot_description) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[13.263281] (-) TimerEvent: {}
+[13.346962] (robot_description) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[13.350083] (robot_description) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[13.378399] (-) TimerEvent: {}
+[13.403637] (robot_description) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[13.404094] (robot_description) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[13.446051] (robot_description) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[13.462457] (robot_description) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[13.480573] (-) TimerEvent: {}
+[13.511623] (robot_description) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[13.511926] (robot_description) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[13.572958] (robot_description) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[13.583502] (-) TimerEvent: {}
+[13.584732] (robot_description) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[13.621144] (robot_description) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[13.692849] (-) TimerEvent: {}
+[13.814313] (-) TimerEvent: {}
+[13.916127] (-) TimerEvent: {}
+[14.021111] (-) TimerEvent: {}
+[14.145844] (-) TimerEvent: {}
+[14.257030] (-) TimerEvent: {}
+[14.361722] (-) TimerEvent: {}
+[14.483172] (-) TimerEvent: {}
+[14.660088] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[14.660512] (-) TimerEvent: {}
+[14.696501] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[14.701986] (robot_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[14.790592] (-) TimerEvent: {}
+[14.814593] (robot_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[14.893563] (-) TimerEvent: {}
+[14.896483] (robot_description) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[14.923744] (robot_description) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[14.998639] (-) TimerEvent: {}
+[15.098746] (robot_description) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[15.100637] (-) TimerEvent: {}
+[15.203143] (-) TimerEvent: {}
+[15.314882] (-) TimerEvent: {}
+[15.415964] (-) TimerEvent: {}
+[15.434677] (robot_description) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[15.479908] (robot_description) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[15.516636] (-) TimerEvent: {}
+[15.618978] (-) TimerEvent: {}
+[15.634037] (robot_description) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[15.721566] (-) TimerEvent: {}
+[15.823469] (-) TimerEvent: {}
+[15.880456] (robot_description) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[15.919790] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[15.924518] (robot_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[15.924789] (-) TimerEvent: {}
+[16.019966] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[16.026867] (-) TimerEvent: {}
+[16.054631] (robot_description) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[16.128376] (-) TimerEvent: {}
+[16.162560] (robot_description) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[16.229045] (-) TimerEvent: {}
+[16.330677] (-) TimerEvent: {}
+[16.435532] (-) TimerEvent: {}
+[16.513077] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[16.536730] (-) TimerEvent: {}
+[16.546869] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[16.549028] (robot_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[16.557539] (robot_description) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[16.561703] (robot_description) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[16.569383] (robot_description) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[16.643537] (-) TimerEvent: {}
+[16.656551] (robot_description) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") \n'}
+[16.667388] (robot_description) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[16.690392] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[16.692036] (robot_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[16.697585] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[16.745043] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[16.745993] (-) TimerEvent: {}
+[16.747538] (robot_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[16.855371] (-) TimerEvent: {}
+[16.960823] (-) TimerEvent: {}
+[17.064915] (-) TimerEvent: {}
+[17.167682] (-) TimerEvent: {}
+[17.271412] (-) TimerEvent: {}
+[17.372741] (-) TimerEvent: {}
+[17.449851] (robot_description) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[17.478483] (robot_description) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at /usr/lib/x86_64-linux-gnu/cmake/jsoncpp/jsoncppConfig.cmake:2 (cmake_policy):\n'}
+[17.479647] (-) TimerEvent: {}
+[17.483904] (robot_description) StderrLine: {'line': b'  Compatibility with CMake < 3.5 will be removed from a future version of\n'}
+[17.485244] (robot_description) StderrLine: {'line': b'  CMake.\n'}
+[17.486234] (robot_description) StderrLine: {'line': b'\n'}
+[17.486461] (robot_description) StderrLine: {'line': b'  Update the VERSION argument <min> value or use a ...<max> suffix to tell\n'}
+[17.486970] (robot_description) StderrLine: {'line': b'  CMake that the project does not need compatibility with older versions.\n'}
+[17.487102] (robot_description) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[17.487207] (robot_description) StderrLine: {'line': b'  /usr/share/cmake/ignition-cmake2/cmake2/FindJSONCPP.cmake:34 (find_package)\n'}
+[17.487790] (robot_description) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/ignition-fuel_tools4/ignition-fuel_tools4-config.cmake:94 (find_package)\n'}
+[17.488081] (robot_description) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:251 (find_package)\n'}
+[17.488205] (robot_description) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[17.488433] (robot_description) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[17.488550] (robot_description) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[17.488654] (robot_description) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:41 (include)\n'}
+[17.488754] (robot_description) StderrLine: {'line': b'  CMakeLists.txt:12 (find_package)\n'}
+[17.488882] (robot_description) StderrLine: {'line': b'\n'}
+[17.488981] (robot_description) StderrLine: {'line': b'\x1b[0m\n'}
+[17.517976] (robot_description) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[17.580655] (-) TimerEvent: {}
+[17.634695] (robot_description) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[17.682651] (-) TimerEvent: {}
+[17.783706] (-) TimerEvent: {}
+[17.885156] (-) TimerEvent: {}
+[17.909328] (robot_description) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[17.967616] (robot_description) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[17.985796] (-) TimerEvent: {}
+[18.086033] (robot_description) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[18.086683] (-) TimerEvent: {}
+[18.188527] (-) TimerEvent: {}
+[18.290325] (-) TimerEvent: {}
+[18.386565] (robot_description) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[18.391338] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[18.391628] (-) TimerEvent: {}
+[18.394628] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[18.398107] (robot_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[18.480368] (robot_description) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[18.483551] (robot_description) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[18.492892] (-) TimerEvent: {}
+[18.594523] (-) TimerEvent: {}
+[18.626359] (robot_description) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[18.695596] (-) TimerEvent: {}
+[18.798603] (-) TimerEvent: {}
+[18.901847] (-) TimerEvent: {}
+[19.004782] (-) TimerEvent: {}
+[19.109696] (-) TimerEvent: {}
+[19.215888] (-) TimerEvent: {}
+[19.245264] (robot_description) StdoutLine: {'line': b'-- Configuring done (19.0s)\n'}
+[19.289901] (robot_description) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[19.313778] (robot_description) StdoutLine: {'line': b'-- Build files have been written to: /home/devraj/ain_ws/build/robot_description\n'}
+[19.361575] (-) TimerEvent: {}
+[19.370750] (robot_description) CommandEnded: {'returncode': 0}
+[19.389147] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'build'}
+[19.389280] (robot_description) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/devraj/ain_ws/build/robot_description', '--', '-j4', '-l4'], 'cwd': '/home/devraj/ain_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devraj'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devraj'), ('OLDPWD', '/home/devraj'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2302'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/devraj/ros2_ws/install:/home/devraj/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'devraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devraj'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/PES2UG23CS167:@/tmp/.ICE-unix/2302,unix/PES2UG23CS167:/tmp/.ICE-unix/2302'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ea5c7aef_8fc9_4e5c_8a2c_bcb83e3301b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.225'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devraj/ain_ws/build/robot_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/devraj/turtlebot3_ws/build/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble')]), 'shell': False}
+[19.462052] (-) TimerEvent: {}
+[19.551601] (robot_description) CommandEnded: {'returncode': 0}
+[19.556798] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'install'}
+[19.565989] (-) TimerEvent: {}
+[19.574343] (robot_description) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/devraj/ain_ws/build/robot_description'], 'cwd': '/home/devraj/ain_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devraj'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devraj'), ('OLDPWD', '/home/devraj'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2302'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/devraj/ros2_ws/install:/home/devraj/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'devraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devraj'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/PES2UG23CS167:@/tmp/.ICE-unix/2302,unix/PES2UG23CS167:/tmp/.ICE-unix/2302'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ea5c7aef_8fc9_4e5c_8a2c_bcb83e3301b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.225'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devraj/ain_ws/build/robot_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/devraj/turtlebot3_ws/build/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble')]), 'shell': False}
+[19.588674] (robot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[19.591374] (robot_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[19.594665] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/launch/display.launch.xml\n'}
+[19.622116] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/launch/gazebo.launch.xml\n'}
+[19.641872] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/urdf/camera.xacro\n'}
+[19.658482] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/urdf/common_properties.xacro\n'}
+[19.666299] (-) TimerEvent: {}
+[19.675705] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/urdf/lidar.xacro\n'}
+[19.692678] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/urdf/mobile_robot.urdf.xacro\n'}
+[19.716254] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/urdf/mobile_robot_base.xacro\n'}
+[19.731712] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/urdf/mobile_robot_gazebo.xacro\n'}
+[19.753638] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/meshes/base_link.dae\n'}
+[19.767102] (-) TimerEvent: {}
+[19.769600] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/meshes/camera.dae\n'}
+[19.789680] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/meshes/motor.dae\n'}
+[19.814657] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/meshes/rplidar.dae\n'}
+[19.831963] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/meshes/ubase_link.dae\n'}
+[19.850481] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/meshes/wheel.dae\n'}
+[19.868451] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/rviz/gazebo_config.rviz\n'}
+[19.868747] (-) TimerEvent: {}
+[19.890129] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/rviz/urdf_config.rviz\n'}
+[19.921484] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description\n'}
+[19.947479] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description\n'}
+[19.970832] (-) TimerEvent: {}
+[19.981515] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh\n'}
+[20.003693] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv\n'}
+[20.041728] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/environment/path.sh\n'}
+[20.066544] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/environment/path.dsv\n'}
+[20.071748] (-) TimerEvent: {}
+[20.083459] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/local_setup.bash\n'}
+[20.102441] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/local_setup.sh\n'}
+[20.129660] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/local_setup.zsh\n'}
+[20.145934] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/local_setup.dsv\n'}
+[20.161843] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/package.dsv\n'}
+[20.171973] (-) TimerEvent: {}
+[20.175070] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description\n'}
+[20.188917] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake\n'}
+[20.204488] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake\n'}
+[20.221629] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_description/share/robot_description/package.xml\n'}
+[20.249726] (robot_description) CommandEnded: {'returncode': 0}
+[20.306411] (-) TimerEvent: {}
+[20.319566] (robot_description) JobEnded: {'identifier': 'robot_description', 'rc': 0}
+[20.324777] (robot_simulation) JobStarted: {'identifier': 'robot_simulation'}
+[20.385420] (robot_simulation) JobProgress: {'identifier': 'robot_simulation', 'progress': 'cmake'}
+[20.390689] (robot_simulation) Command: {'cmd': ['/usr/local/bin/cmake', '/home/devraj/ain_ws/src/src/robot_simulation', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/devraj/ain_ws/install/robot_simulation'], 'cwd': '/home/devraj/ain_ws/build/robot_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devraj'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devraj'), ('OLDPWD', '/home/devraj'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2302'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/devraj/ros2_ws/install:/home/devraj/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'devraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devraj'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/PES2UG23CS167:@/tmp/.ICE-unix/2302,unix/PES2UG23CS167:/tmp/.ICE-unix/2302'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ea5c7aef_8fc9_4e5c_8a2c_bcb83e3301b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.225'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/devraj/ain_ws/install/robot_description:/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devraj/ain_ws/build/robot_simulation'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/devraj/turtlebot3_ws/build/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devraj/ain_ws/install/robot_description:/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble')]), 'shell': False}
+[20.410108] (-) TimerEvent: {}
+[20.511533] (-) TimerEvent: {}
+[20.613632] (-) TimerEvent: {}
+[20.721873] (-) TimerEvent: {}
+[20.734966] (robot_simulation) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[20.824352] (-) TimerEvent: {}
+[20.926101] (-) TimerEvent: {}
+[21.022099] (robot_simulation) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[21.028747] (-) TimerEvent: {}
+[21.132547] (-) TimerEvent: {}
+[21.135719] (robot_simulation) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[21.233561] (-) TimerEvent: {}
+[21.336594] (-) TimerEvent: {}
+[21.437493] (-) TimerEvent: {}
+[21.538825] (-) TimerEvent: {}
+[21.605164] (robot_simulation) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[21.641872] (-) TimerEvent: {}
+[21.679738] (robot_simulation) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[21.680224] (robot_simulation) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[21.680511] (robot_simulation) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[21.742961] (-) TimerEvent: {}
+[21.753683] (robot_simulation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[21.843993] (-) TimerEvent: {}
+[21.950954] (-) TimerEvent: {}
+[22.053198] (-) TimerEvent: {}
+[22.161439] (-) TimerEvent: {}
+[22.268599] (-) TimerEvent: {}
+[22.277226] (robot_simulation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[22.348334] (robot_simulation) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[22.351000] (robot_simulation) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[22.367217] (robot_simulation) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[22.368687] (-) TimerEvent: {}
+[22.471909] (-) TimerEvent: {}
+[22.481585] (robot_simulation) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[22.574537] (-) TimerEvent: {}
+[22.677167] (-) TimerEvent: {}
+[22.782772] (-) TimerEvent: {}
+[22.887028] (-) TimerEvent: {}
+[22.988564] (-) TimerEvent: {}
+[23.091464] (-) TimerEvent: {}
+[23.199338] (-) TimerEvent: {}
+[23.305991] (-) TimerEvent: {}
+[23.413486] (-) TimerEvent: {}
+[23.417531] (robot_simulation) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[23.514890] (-) TimerEvent: {}
+[23.617867] (-) TimerEvent: {}
+[23.720105] (-) TimerEvent: {}
+[23.831561] (-) TimerEvent: {}
+[23.844847] (robot_simulation) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[23.944087] (-) TimerEvent: {}
+[24.054581] (-) TimerEvent: {}
+[24.159539] (-) TimerEvent: {}
+[24.272320] (-) TimerEvent: {}
+[24.400938] (-) TimerEvent: {}
+[24.450289] (robot_simulation) StdoutLine: {'line': b'-- Configuring done (4.0s)\n'}
+[24.491965] (robot_simulation) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[24.501552] (-) TimerEvent: {}
+[24.504570] (robot_simulation) StdoutLine: {'line': b'-- Build files have been written to: /home/devraj/ain_ws/build/robot_simulation\n'}
+[24.520518] (robot_simulation) CommandEnded: {'returncode': 0}
+[24.521642] (robot_simulation) JobProgress: {'identifier': 'robot_simulation', 'progress': 'build'}
+[24.530419] (robot_simulation) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/devraj/ain_ws/build/robot_simulation', '--', '-j4', '-l4'], 'cwd': '/home/devraj/ain_ws/build/robot_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devraj'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devraj'), ('OLDPWD', '/home/devraj'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2302'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/devraj/ros2_ws/install:/home/devraj/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'devraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devraj'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/PES2UG23CS167:@/tmp/.ICE-unix/2302,unix/PES2UG23CS167:/tmp/.ICE-unix/2302'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ea5c7aef_8fc9_4e5c_8a2c_bcb83e3301b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.225'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/devraj/ain_ws/install/robot_description:/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devraj/ain_ws/build/robot_simulation'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/devraj/turtlebot3_ws/build/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devraj/ain_ws/install/robot_description:/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble')]), 'shell': False}
+[24.602827] (-) TimerEvent: {}
+[24.642956] (robot_simulation) CommandEnded: {'returncode': 0}
+[24.649384] (robot_simulation) JobProgress: {'identifier': 'robot_simulation', 'progress': 'install'}
+[24.652892] (robot_simulation) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/devraj/ain_ws/build/robot_simulation'], 'cwd': '/home/devraj/ain_ws/build/robot_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devraj'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devraj'), ('OLDPWD', '/home/devraj'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2302'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/devraj/ros2_ws/install:/home/devraj/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'devraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devraj'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/PES2UG23CS167:@/tmp/.ICE-unix/2302,unix/PES2UG23CS167:/tmp/.ICE-unix/2302'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ea5c7aef_8fc9_4e5c_8a2c_bcb83e3301b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.225'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/devraj/ain_ws/install/robot_description:/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devraj/ain_ws/build/robot_simulation'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=bc762d15c1ee81c0c094e3c069dc8b59'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/devraj/turtlebot3_ws/build/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/build/turtlebot3_example:/home/devraj/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/devraj/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devraj/ain_ws/install/robot_description:/home/devraj/ros2_ws/install/indoor_robot:/home/devraj/turtlebot3_ws/install/turtlebot3:/home/devraj/turtlebot3_ws/install/turtlebot3_simulations:/home/devraj/turtlebot3_ws/install/turtlebot3_bringup:/home/devraj/turtlebot3_ws/install/turtlebot3_node:/home/devraj/turtlebot3_ws/install/turtlebot3_navigation2:/home/devraj/turtlebot3_ws/install/turtlebot3_fake_node:/home/devraj/turtlebot3_ws/install/turtlebot3_msgs:/home/devraj/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_gazebo:/home/devraj/turtlebot3_ws/install/turtlebot3_description:/home/devraj/turtlebot3_ws/install/turtlebot3_cartographer:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_examples:/home/devraj/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/devraj/turtlebot3_ws/install/dynamixel_sdk:/home/devraj/turtlebot3_ws/install/turtlebot3_teleop:/home/devraj/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble')]), 'shell': False}
+[24.683627] (robot_simulation) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.687144] (robot_simulation) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[24.711039] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/launch/autonomous_navigation.launch.py\n'}
+[24.714890] (-) TimerEvent: {}
+[24.734520] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/launch/house_sim.launch.py\n'}
+[24.753116] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/launch/house_slam.launch.py\n'}
+[24.774952] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/config/ekf.yaml\n'}
+[24.791563] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/config/nav2_config.rviz\n'}
+[24.810893] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/worlds/house.world\n'}
+[24.815341] (-) TimerEvent: {}
+[24.830526] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/maps/house_map.pgm\n'}
+[24.850042] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/maps/house_map.yaml\n'}
+[24.871725] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/params/nav2_params.yaml\n'}
+[24.892803] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/ament_index/resource_index/package_run_dependencies/robot_simulation\n'}
+[24.907876] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/ament_index/resource_index/parent_prefix_path/robot_simulation\n'}
+[24.942450] (-) TimerEvent: {}
+[24.950735] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.sh\n'}
+[24.970647] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/ament_prefix_path.dsv\n'}
+[24.988004] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/path.sh\n'}
+[25.011980] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/environment/path.dsv\n'}
+[25.033488] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.bash\n'}
+[25.044302] (-) TimerEvent: {}
+[25.051379] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.sh\n'}
+[25.064655] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.zsh\n'}
+[25.087802] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/local_setup.dsv\n'}
+[25.104190] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/package.dsv\n'}
+[25.137660] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/ament_index/resource_index/packages/robot_simulation\n'}
+[25.145700] (-) TimerEvent: {}
+[25.155667] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig.cmake\n'}
+[25.175406] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/cmake/robot_simulationConfig-version.cmake\n'}
+[25.196774] (robot_simulation) StdoutLine: {'line': b'-- Symlinking: /home/devraj/ain_ws/install/robot_simulation/share/robot_simulation/package.xml\n'}
+[25.231829] (robot_simulation) CommandEnded: {'returncode': 0}
+[25.249711] (-) TimerEvent: {}
+[25.298060] (robot_simulation) JobEnded: {'identifier': 'robot_simulation', 'rc': 0}
+[25.300126] (-) EventReactorShutdown: {}
