@@ -1,1 +1,0 @@
-/home/devraj/ain_ws/src/src/robot_simulation/launch/autonomous_navigation.launch.py
